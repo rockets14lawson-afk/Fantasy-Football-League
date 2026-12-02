@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-01T23:34:01.481557+00:00",
+  "lastUpdated": "2026-12-02T18:27:06.315530+00:00",
   "currentMatchupPeriod": 13,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1569,7 +1569,7 @@
         "teamId": 5,
         "manager": "Steve P.",
         "playerId": -16014,
-        "playerName": "Rams D/ST",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2185,7 +2185,7 @@
         "teamId": 7,
         "manager": "Matt",
         "playerId": 4360248,
-        "playerName": null,
+        "playerName": "Kyle Pitts Sr.",
         "bidAmount": 0,
         "keeper": false
       },
@@ -2515,7 +2515,7 @@
         "teamId": 8,
         "manager": "Toby",
         "playerId": -16002,
-        "playerName": null,
+        "playerName": "Bills D/ST",
         "bidAmount": 0,
         "keeper": false
       },
