@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-03T19:48:11.250326+00:00",
+  "lastUpdated": "2026-12-04T10:00:06.378977+00:00",
   "currentMatchupPeriod": 13,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1811,7 +1811,7 @@
         "teamId": 10,
         "manager": "Philip",
         "playerId": 4361411,
-        "playerName": "Pat Freiermuth",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2295,7 +2295,7 @@
         "teamId": 8,
         "manager": "Toby",
         "playerId": 4360689,
-        "playerName": "Tyler Shough",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2526,7 +2526,7 @@
         "teamId": 2,
         "manager": "Hunter",
         "playerId": 4688813,
-        "playerName": "Josh Downs",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
