@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-06T16:37:23.434704+00:00",
+  "lastUpdated": "2026-12-06T22:55:16.068800+00:00",
   "currentMatchupPeriod": 13,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1734,7 +1734,7 @@
         "teamId": 10,
         "manager": "Philip",
         "playerId": 3128429,
-        "playerName": null,
+        "playerName": "Courtland Sutton",
         "bidAmount": 0,
         "keeper": false
       },
