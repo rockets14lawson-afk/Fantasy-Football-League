@@ -1,109 +1,109 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-08T03:46:34.640680+00:00",
-  "currentMatchupPeriod": 13,
+  "lastUpdated": "2026-12-08T14:56:24.451712+00:00",
+  "currentMatchupPeriod": 14,
   "currentScoringPeriod": 1,
   "teams": [
     {
       "teamId": 9,
       "teamName": "89 and a  Wake Up",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0,
-      "pointsFor": 2019.6,
-      "pointsAgainst": 1535.1,
-      "percentage": 0.8333333333333334
+      "pointsFor": 2163.5,
+      "pointsAgainst": 1622.3,
+      "percentage": 0.8461538461538461
     },
     {
       "teamId": 3,
       "teamName": "Zero Dark Purdy",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0,
-      "pointsFor": 1788.4,
-      "pointsAgainst": 1735.3,
-      "percentage": 0.8333333333333334
+      "pointsFor": 1976.7,
+      "pointsAgainst": 1889.4,
+      "percentage": 0.8461538461538461
     },
     {
       "teamId": 10,
       "teamName": "Ceedeez Gibbs",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1982.6,
-      "pointsAgainst": 1836.8,
-      "percentage": 0.5833333333333334
+      "pointsFor": 2108.8,
+      "pointsAgainst": 1940.1,
+      "percentage": 0.6153846153846154
     },
     {
       "teamId": 4,
       "teamName": "Let's Go Muskies!",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1958.0,
-      "pointsAgainst": 1798.3,
-      "percentage": 0.5833333333333334
+      "pointsFor": 2085.0,
+      "pointsAgainst": 1906.1,
+      "percentage": 0.6153846153846154
     },
     {
       "teamId": 2,
       "teamName": "Middle of the road",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1765.6,
-      "pointsAgainst": 1679.9,
-      "percentage": 0.5
+      "pointsFor": 1889.2,
+      "pointsAgainst": 1855.6,
+      "percentage": 0.46153846153846156
     },
     {
       "teamId": 7,
       "teamName": "Nabers ran Achane in McBride",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointsFor": 1891.3,
-      "pointsAgainst": 1814.6,
-      "percentage": 0.4166666666666667
-    },
-    {
-      "teamId": 5,
-      "teamName": "Papa Johns",
-      "wins": 5,
-      "losses": 7,
-      "ties": 0,
-      "pointsFor": 1642.3,
-      "pointsAgainst": 1858.6,
-      "percentage": 0.4166666666666667
+      "pointsFor": 2045.4,
+      "pointsAgainst": 2002.9,
+      "percentage": 0.38461538461538464
     },
     {
       "teamId": 1,
       "teamName": "Spitters Are Quitters",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointsFor": 1637.9,
-      "pointsAgainst": 1847.4,
-      "percentage": 0.4166666666666667
+      "pointsFor": 1745.7,
+      "pointsAgainst": 1974.4,
+      "percentage": 0.38461538461538464
+    },
+    {
+      "teamId": 5,
+      "teamName": "Papa Johns",
+      "wins": 5,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 1729.5,
+      "pointsAgainst": 2002.5,
+      "percentage": 0.38461538461538464
     },
     {
       "teamId": 6,
       "teamName": "Stone Cold Steve",
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pointsFor": 1723.6,
-      "pointsAgainst": 1919.6,
-      "percentage": 0.25
+      "pointsFor": 1826.9,
+      "pointsAgainst": 2045.8,
+      "percentage": 0.23076923076923078
     },
     {
       "teamId": 8,
       "teamName": "Team H00ch",
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
       "ties": 0,
-      "pointsFor": 1584.5,
-      "pointsAgainst": 1968.2,
-      "percentage": 0.16666666666666666
+      "pointsFor": 1760.2,
+      "pointsAgainst": 2091.8,
+      "percentage": 0.23076923076923078
     }
   ],
   "schedule": [
@@ -590,42 +590,42 @@
     {
       "matchupPeriodId": 13,
       "homeTeamId": 4,
-      "homeScore": 0.0,
+      "homeScore": 127.0,
       "awayTeamId": 1,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 107.8,
+      "winner": "HOME"
     },
     {
       "matchupPeriodId": 13,
       "homeTeamId": 2,
-      "homeScore": 0.0,
+      "homeScore": 123.6,
       "awayTeamId": 8,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 175.7,
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 13,
       "homeTeamId": 3,
-      "homeScore": 0.0,
+      "homeScore": 188.3,
       "awayTeamId": 7,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 154.1,
+      "winner": "HOME"
     },
     {
       "matchupPeriodId": 13,
       "homeTeamId": 5,
-      "homeScore": 0.0,
+      "homeScore": 87.2,
       "awayTeamId": 9,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 143.9,
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 13,
       "homeTeamId": 6,
-      "homeScore": 0.0,
+      "homeScore": 103.3,
       "awayTeamId": 10,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 126.2,
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 14,
@@ -2628,7 +2628,13 @@
       "closestGame": "Josh defeated Steve H. by 19.50",
       "gameOfWeek": "Devin 175.60 \u2014 Matt 151.00"
     },
-    "13": null,
+    "13": {
+      "highestScorer": "Mike \u2014 188.30 pts",
+      "lowestScorer": "Steve P. \u2014 87.20 pts",
+      "biggestBlowout": "Josh defeated Steve P. by 56.70",
+      "closestGame": "Tom defeated Devin by 19.20",
+      "gameOfWeek": "Devin 107.80 \u2014 Tom 127.00"
+    },
     "14": null
   }
 }
