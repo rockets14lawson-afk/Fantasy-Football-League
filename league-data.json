@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-09T01:07:41.085510+00:00",
+  "lastUpdated": "2026-12-09T12:40:03.750191+00:00",
   "currentMatchupPeriod": 14,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1184,7 +1184,7 @@
         "teamId": 4,
         "manager": "Tom",
         "playerId": 4685512,
-        "playerName": "Jadarian Price",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2097,7 +2097,7 @@
         "teamId": 1,
         "manager": "Devin",
         "playerId": 4870795,
-        "playerName": "Makai Lemon",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2515,7 +2515,7 @@
         "teamId": 8,
         "manager": "Toby",
         "playerId": -16002,
-        "playerName": "Bills D/ST",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2526,7 +2526,7 @@
         "teamId": 2,
         "manager": "Hunter",
         "playerId": 4688813,
-        "playerName": null,
+        "playerName": "Josh Downs",
         "bidAmount": 0,
         "keeper": false
       },
