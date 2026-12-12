@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-11T09:31:09.120172+00:00",
+  "lastUpdated": "2026-12-12T02:46:28.802399+00:00",
   "currentMatchupPeriod": 14,
   "currentScoringPeriod": 1,
   "teams": [
@@ -2064,7 +2064,7 @@
         "teamId": 4,
         "manager": "Tom",
         "playerId": 4569682,
-        "playerName": null,
+        "playerName": "Audric Estime",
         "bidAmount": 0,
         "keeper": false
       },
@@ -2438,7 +2438,7 @@
         "teamId": 3,
         "manager": "Mike",
         "playerId": 4366031,
-        "playerName": "Tank Dell",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
