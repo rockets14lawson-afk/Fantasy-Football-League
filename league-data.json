@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-13T06:57:37.959464+00:00",
+  "lastUpdated": "2026-12-13T22:37:58.884078+00:00",
   "currentMatchupPeriod": 14,
   "currentScoringPeriod": 1,
   "teams": [
@@ -2152,7 +2152,7 @@
         "teamId": 6,
         "manager": "Steve H.",
         "playerId": 2971573,
-        "playerName": "Ka'imi Fairbairn",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
