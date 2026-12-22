@@ -1,8 +1,8 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-22T03:34:16.336970+00:00",
-  "currentMatchupPeriod": 15,
+  "lastUpdated": "2026-12-22T10:42:36.436430+00:00",
+  "currentMatchupPeriod": 16,
   "currentScoringPeriod": 1,
   "teams": [
     {
@@ -670,7 +670,7 @@
     {
       "matchupPeriodId": 15,
       "homeTeamId": 9,
-      "homeScore": 0.0,
+      "homeScore": 152.3,
       "awayTeamId": null,
       "awayScore": 0,
       "winner": "UNDECIDED"
@@ -678,23 +678,23 @@
     {
       "matchupPeriodId": 15,
       "homeTeamId": 4,
-      "homeScore": 0.0,
+      "homeScore": 154.1,
       "awayTeamId": 2,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 108.3,
+      "winner": "HOME"
     },
     {
       "matchupPeriodId": 15,
       "homeTeamId": 10,
-      "homeScore": 0.0,
+      "homeScore": 175.7,
       "awayTeamId": 7,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 194.5,
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 15,
       "homeTeamId": 3,
-      "homeScore": 0.0,
+      "homeScore": 169.3,
       "awayTeamId": null,
       "awayScore": 0,
       "winner": "UNDECIDED"
@@ -702,16 +702,56 @@
     {
       "matchupPeriodId": 15,
       "homeTeamId": 1,
-      "homeScore": 0.0,
+      "homeScore": 136.6,
       "awayTeamId": 5,
-      "awayScore": 0.0,
-      "winner": "UNDECIDED"
+      "awayScore": 107.3,
+      "winner": "HOME"
     },
     {
       "matchupPeriodId": 15,
       "homeTeamId": 6,
+      "homeScore": 126.9,
+      "awayTeamId": 8,
+      "awayScore": 131.0,
+      "winner": "AWAY"
+    },
+    {
+      "matchupPeriodId": 16,
+      "homeTeamId": 9,
+      "homeScore": 0.0,
+      "awayTeamId": 4,
+      "awayScore": 0.0,
+      "winner": "UNDECIDED"
+    },
+    {
+      "matchupPeriodId": 16,
+      "homeTeamId": 3,
+      "homeScore": 0.0,
+      "awayTeamId": 7,
+      "awayScore": 0.0,
+      "winner": "UNDECIDED"
+    },
+    {
+      "matchupPeriodId": 16,
+      "homeTeamId": 10,
+      "homeScore": 0.0,
+      "awayTeamId": 2,
+      "awayScore": 0.0,
+      "winner": "UNDECIDED"
+    },
+    {
+      "matchupPeriodId": 16,
+      "homeTeamId": 1,
       "homeScore": 0.0,
       "awayTeamId": 8,
+      "awayScore": 0.0,
+      "winner": "UNDECIDED"
+    },
+    {
+      "matchupPeriodId": 16,
+      "homeTeamId": 5,
+      "homeScore": 0.0,
+      "awayTeamId": 6,
       "awayScore": 0.0,
       "winner": "UNDECIDED"
     }
