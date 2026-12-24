@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-24T07:53:38.992939+00:00",
+  "lastUpdated": "2026-12-24T15:11:53.303513+00:00",
   "currentMatchupPeriod": 16,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1492,7 +1492,7 @@
         "teamId": 4,
         "manager": "Tom",
         "playerId": 4047650,
-        "playerName": "DK Metcalf",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
