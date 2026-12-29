@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-29T08:50:41.557531+00:00",
+  "lastUpdated": "2026-12-29T16:49:16.651674+00:00",
   "currentMatchupPeriod": 17,
   "currentScoringPeriod": 1,
   "teams": [
@@ -2621,7 +2621,7 @@
         "teamId": 6,
         "manager": "Steve H.",
         "playerId": -16024,
-        "playerName": "Chargers D/ST",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
