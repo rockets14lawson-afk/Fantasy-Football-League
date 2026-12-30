@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-29T22:28:00.163073+00:00",
+  "lastUpdated": "2026-12-30T02:54:23.891292+00:00",
   "currentMatchupPeriod": 17,
   "currentScoringPeriod": 1,
   "teams": [
@@ -2544,7 +2544,7 @@
         "teamId": 5,
         "manager": "Steve P.",
         "playerId": 4241474,
-        "playerName": "Brian Robinson Jr.",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2643,7 +2643,7 @@
         "teamId": 8,
         "manager": "Toby",
         "playerId": -16002,
-        "playerName": null,
+        "playerName": "Bills D/ST",
         "bidAmount": 0,
         "keeper": false
       },
