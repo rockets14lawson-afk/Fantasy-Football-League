@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-30T02:54:23.891292+00:00",
+  "lastUpdated": "2026-12-30T10:06:46.411890+00:00",
   "currentMatchupPeriod": 17,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1719,7 +1719,7 @@
         "teamId": 10,
         "manager": "Philip",
         "playerId": 2976212,
-        "playerName": "Stefon Diggs",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
@@ -2599,7 +2599,7 @@
         "teamId": 10,
         "manager": "Philip",
         "playerId": 4608686,
-        "playerName": "Kyle Monangai",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
