@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2026-12-31T18:53:08.767131+00:00",
+  "lastUpdated": "2026-12-31T23:55:38.962855+00:00",
   "currentMatchupPeriod": 17,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1697,7 +1697,7 @@
         "teamId": 5,
         "manager": "Steve P.",
         "playerId": -16014,
-        "playerName": null,
+        "playerName": "Rams D/ST",
         "bidAmount": 0,
         "keeper": false
       },
@@ -1972,7 +1972,7 @@
         "teamId": 4,
         "manager": "Tom",
         "playerId": 16737,
-        "playerName": "Mike Evans",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
