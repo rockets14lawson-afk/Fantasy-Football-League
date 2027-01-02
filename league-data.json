@@ -1,7 +1,7 @@
 {
   "leagueId": "90156758",
   "season": 2026,
-  "lastUpdated": "2027-01-02T08:34:49.526131+00:00",
+  "lastUpdated": "2027-01-02T15:46:22.388085+00:00",
   "currentMatchupPeriod": 17,
   "currentScoringPeriod": 1,
   "teams": [
@@ -1499,7 +1499,7 @@
         "teamId": 10,
         "manager": "Philip",
         "playerId": 16800,
-        "playerName": "Davante Adams",
+        "playerName": null,
         "bidAmount": 0,
         "keeper": false
       },
